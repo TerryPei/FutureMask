@@ -190,20 +190,35 @@ Predictions are written to `outputs/<model_name>/<task>/pred.json` and scored in
 
 ## Results
 
-All numbers below are produced **by this repository** and parsed directly from the committed [`logs/`](./logs) via [`get_results.py`](./get_results.py) → [`results/grouped_log_metrics_table.csv`](./results/grouped_log_metrics_table.csv). Metrics are **Accuracy** (most tasks) or **Rouge-L** (caption-style tasks: CLEVR-Change, Spot-the-Diff). See the paper for the full official tables.
+The tables below are **Table 4 of the paper** — performance across vision–language tasks for the baseline causal mask (`Mᶜ`), the three future-aware masks (`Mᵛ²ᵗ`, `Mᵛ²ᵛ`, `Mᶠ`), and their lightweight merge variants (prefix size = 1). Metric is **Accuracy**, except `CLEVR`† and `SpotDiff`† which are **Rouge-L**. **Bold** = best in column. The repo's own re-runs are also committed under [`logs/`](./logs) / [`results/`](./results) and can be regenerated with [`get_results.py`](./get_results.py).
 
-### Selected MileBench tasks — LLaVA-1.5-7B (%)
+<sub>Columns: **ActionL** ActionLocalization · **ActionP** ActionPrediction · **ActionS** ActionSequence · **CLEVR** CLEVR-Change · **Order** CharacterOrder · **DocVQA** · **Nav** EgocentricNavigation · **Moving** MovingAttribute · **OCRVQA** OCR-VQA · **Object** ObjectExistence · **SpotDiff** Spot-the-Diff · **State** StateChange · **TQA**.</sub>
 
-| Mask | OCR-VQA | TQA | CLEVR-Change† | Spot-the-Diff† | Moving-Attr | Ego-Nav | State-Change | Action-Pred |
-| :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| `Mᶜ` (causal baseline)        |  8.5 | 32.0 | 16.6 | 16.2 | 49.0 | 31.0 | 30.0 | **51.5** |
-| **`Mᶠ`** (Future-Full)        | 22.5 | **40.0** | **18.7** | **17.1** | **50.5** | 32.0 | 31.5 | 50.0 |
-| **`Mᵛ²ᵛ`** (Visual→Visual)    | **23.0** | 38.5 | 18.1 | 16.7 | 49.0 | 32.0 | 30.5 | 49.5 |
-| **`Mᵛ²ᵗ`** (Visual→Textual)   | 22.0 | 38.5 | 18.1 | 16.5 | 49.0 | 32.0 | **32.5** | 49.5 |
+#### LLaVA-1.5-7B
 
-<sub>† Rouge-L. All other columns are Accuracy. **Bold** = best in column.</sub>
+| Mask | ActionL | ActionP | ActionS | CLEVR† | Order | DocVQA | Nav | Moving | OCRVQA | Object | SpotDiff† | State | TQA |
+| :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| `Mᶜ`            | 0.230 | **0.515** | 0.445 | 0.166 | 0.245 | **0.450** | 0.310 | 0.490 | 0.225 | 0.485 | 0.162 | 0.300 | 0.320 |
+| `Mᵛ²ᵗ`          | 0.250 | 0.495 | 0.435 | 0.181 | 0.250 | 0.445 | 0.320 | 0.490 | **0.230** | 0.495 | 0.165 | 0.305 | 0.385 |
+| `Mᵛ²ᵛ`          | **0.255** | **0.515** | 0.440 | 0.177 | 0.250 | 0.430 | **0.325** | **0.515** | 0.220 | 0.500 | 0.167 | **0.325** | 0.385 |
+| `Mᶠ`            | 0.250 | 0.500 | **0.450** | 0.187 | 0.255 | 0.430 | 0.320 | 0.505 | 0.225 | 0.505 | 0.171 | 0.315 | **0.400** |
+| `Mᵛ²ᵛ`+merge    | 0.225 | 0.510 | 0.435 | 0.175 | **0.270** | 0.445 | 0.320 | 0.490 | 0.205 | **0.510** | 0.167 | 0.305 | 0.385 |
+| `Mᵛ²ᵗ`+merge    | 0.245 | 0.495 | 0.435 | 0.180 | 0.250 | 0.445 | 0.320 | 0.490 | **0.230** | 0.495 | 0.164 | 0.305 | 0.375 |
+| `Mᶠ`+merge      | 0.245 | 0.500 | **0.450** | **0.188** | 0.265 | 0.420 | 0.320 | 0.505 | 0.225 | 0.490 | **0.173** | 0.320 | 0.375 |
 
-**Takeaways.** Relaxing future masking for visual tokens delivers large gains on **text-rich** tasks (OCR-VQA: **8.5 → 23.0**, TQA: **32.0 → 40.0**) and consistent gains on **visual-relation** and **temporal** tasks, with the best mask depending on the task family — exactly the modality-aware behavior the paper predicts. The full 7B/13B breakdown across all 28 tasks lives in [`results/`](./results) and [`logs/`](./logs).
+#### LLaVA-1.5-13B
+
+| Mask | ActionL | ActionP | ActionS | CLEVR† | Order | DocVQA | Nav | Moving | OCRVQA | Object | SpotDiff† | State | TQA |
+| :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| `Mᶜ`            | 0.230 | 0.450 | 0.450 | 0.157 | 0.435 | 0.455 | 0.260 | 0.500 | **0.455** | 0.470 | **0.158** | 0.360 | 0.495 |
+| `Mᵛ²ᵗ`          | 0.245 | 0.455 | 0.495 | 0.156 | **0.445** | 0.460 | **0.270** | 0.500 | 0.415 | 0.475 | 0.120 | 0.360 | 0.515 |
+| `Mᵛ²ᵛ`          | 0.225 | 0.455 | **0.500** | 0.157 | 0.435 | **0.465** | 0.265 | 0.500 | 0.415 | 0.475 | 0.143 | 0.360 | **0.525** |
+| `Mᶠ`            | 0.245 | **0.460** | 0.495 | 0.156 | 0.440 | 0.460 | 0.260 | **0.510** | 0.415 | 0.475 | 0.155 | **0.370** | 0.510 |
+| `Mᵛ²ᵛ`+merge    | 0.245 | 0.455 | 0.495 | 0.155 | **0.445** | 0.460 | **0.270** | 0.500 | 0.415 | 0.475 | 0.141 | 0.360 | 0.515 |
+| `Mᵛ²ᵗ`+merge    | 0.245 | 0.455 | 0.495 | 0.155 | **0.445** | 0.460 | **0.270** | 0.500 | 0.415 | 0.475 | 0.119 | 0.360 | 0.510 |
+| `Mᶠ`+merge      | **0.255** | 0.450 | 0.495 | **0.158** | **0.445** | **0.465** | 0.260 | 0.505 | 0.415 | **0.480** | 0.115 | 0.355 | **0.525** |
+
+**Takeaways.** The best mask is **task-dependent** — the paper's central message. On 7B, `Mᵛ²ᵛ` (visual→visual) tops several temporal / spatial tasks (Moving 0.490 → **0.515**, Nav 0.310 → **0.325**, State 0.300 → **0.325**), while `Mᶠ` (full future) gives the strongest TQA (0.320 → **0.400**) and the best CLEVR-Change / Spot-the-Diff. Crucially, the **Light `+merge` variants match or beat their full counterparts** on many columns while decoding **1.6–3.1× faster** (see below) — e.g. 7B `Mᶠ`+merge attains the table-best CLEVR-Change (**0.188**) and Spot-the-Diff (**0.173**). Gains are smaller and mixed on text-dominant columns at 13B (the causal baseline stays best on OCRVQA and Spot-the-Diff), consistent with the finding that strict causal masking still matters for text alignment.
 
 ### Decoding latency — the `+merge` payoff
 

@@ -1,0 +1,41 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---- Environments ----
+.env
+.venv/
+env/
+venv/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# ---- Project: large / regenerable artifacts ----
+# Raw per-sample predictions (regenerate with generate.py). Scored
+# metrics live in logs/ and results/, which ARE committed.
+outputs/
+outputs_combine_1/
+
+# Downloaded benchmark data and checkpoints
+MLBench/
+MileBench/
+data/
+*.pth
+*.bin
+*.safetensors
+
+# Download / misc logs
+wget-log*
+version.txt.*

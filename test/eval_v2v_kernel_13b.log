@@ -1,0 +1,640 @@
+nohup: ignoring input
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--ALFRED No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--ActionLocalization No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--ActionPrediction No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--ActionSequence No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--CLEVR-Change No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--CharacterOrder No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--CounterfactualInference No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--DocVQA No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--EgocentricNavigation No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--GPR1200 No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--IEdit No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--ImageNeedleInAHaystack No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--MMCoQA No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--MovingAttribute No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--MovingDirection No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--MultiModalQA No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--OCR-VQA No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--ObjectExistence No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--ObjectInteraction No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--ObjectShuffle No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--SceneTransition No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--SlideVQA No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--Spot-the-Diff No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--StateChange No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--TQA No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--TextNeedleInAHaystack No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--WebQA No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--WikiVQA No prediction file found
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_cpu_threads_per_process` was set to `64` to improve out-of-box performance when training on CPUs
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 47, in main
+    args.func(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 979, in launch_command
+    deepspeed_launcher(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/commands/launch.py", line 670, in deepspeed_launcher
+    cmd, current_env = prepare_deepspeed_cmd_env(args)
+  File "/mnt/afs/intern/huangtao3/miniconda3/envs/csp/lib/python3.10/site-packages/accelerate/utils/launch.py", line 276, in prepare_deepspeed_cmd_env
+    raise ConnectionError(
+ConnectionError: Tried to launch distributed communication on port `27649`, but another process is utilizing it. Please specify a different port (such as using the `----main_process_port` flag or specifying a different `main_process_port` in your config file) and rerun your script. To automatically use the next open port (on a single node), you can set this to `0`.
+Traceback (most recent call last):
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 301, in <module>
+    main(args)
+  File "/mnt/afs/intern/huangtao3/xiaohuan/CSP/evaluate.py", line 270, in main
+    raise ValueError(f'{model_name}--{dataset} No prediction file found')
+ValueError: new_eval_future_v2v_kernel_13b_v1.5--nuscenes No prediction file found
+Collecting result of new_eval_future_v2v_kernel_13b_v1.5...
+	new_eval_future_v2v_kernel_13b_v1.5--ActionLocalization  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--ActionPrediction  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--ActionSequence  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--CharacterOrder  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--CounterfactualInference  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--EgocentricNavigation  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--MovingAttribute  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--MovingDirection  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--ObjectExistence  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--ObjectInteraction  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--ObjectShuffle  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--SceneTransition  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--StateChange  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--ALFRED  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--CLEVR-Change  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--DocVQA  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--IEdit  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--MMCoQA  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--MultiModalQA  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--nuscenes  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--OCR-VQA  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--SlideVQA  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--Spot-the-Diff  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--TQA  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--WebQA  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--WikiVQA  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--TextNeedleInAHaystack  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--ImageNeedleInAHaystack  No evaluation file found
+	new_eval_future_v2v_kernel_13b_v1.5--GPR1200  No evaluation file found

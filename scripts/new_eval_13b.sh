@@ -1,0 +1,94 @@
+#!/bin/bash
+
+# source $HOME/anaconda3/bin/activate /users/anaconda3/envs/milebench
+
+export TOKENIZERS_PARALLELISM=false
+
+# Set the CUDA device to GPU 1
+export CUDA_VISIBLE_DEVICES=6
+
+GEN_SCRIPT_PATH=generate.py
+EVAL_SCRIPT_PATH=evaluate.py
+DATA_DIR=MLBench
+MODEL_CONFIG_PATH=configs/13b_model_configs.yaml
+RATIO_PATH=configs/13b.yaml
+gpu_num=1
+
+KV_MODE=new
+HH_R=0.1
+RECENT_R=0.1
+MODEL=new_csp_13b_flash263_v2
+
+# CLEVR-Change EgocentricNavigation SlideVQA nuscenes
+
+for dataset_name in GPR1200; do # ALFRED ActionLocalization ActionPrediction ActionSequence CLEVR-Change CharacterOrder CounterfactualInference DocVQA EgocentricNavigation GPR1200 IEdit ImageNeedleInAHaystack MMCoQA MovingAttribute MovingDirection MultiModalQA OCR-VQA ObjectExistence ObjectInteraction ObjectShuffle SceneTransition SlideVQA Spot-the-Diff StateChange TQA TextNeedleInAHaystack WebQA WikiVQA nuscenes; do
+    # Set batch size: max(int(batch_image/n_img),1)
+    if [ ${dataset_name} = "MMCoQA" ] || [ ${dataset_name} = "TextNeedleInAHaystack" ] || [ ${dataset_name} = "ImageNeedleInAHaystack" ] || [ ${dataset_name} = "GPR1200" ]
+    then
+        BATCH_SIZE=1
+    else
+        BATCH_SIZE=24 # to be 24
+    fi
+
+    mkdir -p logs/${model}
+
+    # Start generating
+    accelerate launch --config_file ./configs/accelerate_configs.yaml \
+        --main_process_port 29527  \
+        --num_machines 1 \
+        --machine_rank 0 \
+        --num_processes ${gpu_num} \
+        --deepspeed_multinode_launcher standard \
+        \
+        ${GEN_SCRIPT_PATH} \
+        --data_dir ${DATA_DIR} \
+        --dataset_name ${dataset_name}  \
+        --model_name ${MODEL} \
+        --output_dir outputs \
+        --batch-image ${BATCH_SIZE} \
+        --model_configs ${MODEL_CONFIG_PATH} \
+        --dataset_cross_ratio ${RATIO_PATH} \
+        --overwrite \
+        --kv_mode ${KV_MODE}
+        >> logs/${model}/${dataset_name}.log
+
+    # Start evaluating
+    python ${EVAL_SCRIPT_PATH} \
+        --data-dir ${DATA_DIR} \
+        --dataset ${dataset_name} \
+        --result-dir outputs/${MODEL} \
+        >> logs/${model}/${dataset_name}.log
+
+    # ############################## Combined to 1 image ###########################
+    # # Start generating
+    # accelerate launch --config_file ./configs/accelerate_configs.yaml \
+    #     --main_process_port 29500  \
+    #     --num_machines 1 \
+    #     --machine_rank 0 \
+    #     --num_processes ${gpu_num}  \
+    #     --deepspeed_multinode_launcher standard \
+    #     \
+    #     ${GEN_SCRIPT_PATH} \
+    #     --data_dir ${DATA_DIR} \
+    #     --dataset_name ${dataset_name}  \
+    #     --model_name ${model} \
+    #     --output_dir outputs_combine_1 \
+    #     --batch-image ${BATCH_SIZE} \
+    #     --model_configs ${MODEL_CONFIG_PATH} \
+    #     --overwrite \
+    #     --combine_image 1 \
+    #     > logs/${model}/${dataset_name}_combine_1.log
+
+    # # Start evaluating
+    # python ${EVAL_SCRIPT_PATH} \
+    #     --data-dir ${DATA_DIR} \
+    #     --dataset ${dataset_name} \
+    #     --result-dir outputs_combine_1/${model} \
+    #     >> logs/${model}/${dataset_name}_combine_1.log
+done
+
+
+# # dump score_all
+# python score.py \
+#     --result-dir outputs \
+#     --models ${MODEL}  # models to eval
